@@ -240,8 +240,8 @@ ul {
   min-height: 100vh;
   min-height: 100svh;
   background:
-    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
-    url("https://cdn.prod.website-files.com/63fceb66d93d9734d19cb7a6/64164be1a3139e524ee893b9_PBC(FullSize_-1.jpg") center top / cover no-repeat;
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)),
+    url("images/hero-building.jpg") center 60% / cover no-repeat;
   color: var(--white);
   text-align: center;
 }
@@ -257,6 +257,7 @@ ul {
   font-size: clamp(44px, 8vw, 64px);
   line-height: 1.1;
   text-transform: uppercase;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.6);
   margin-bottom: 32px;
 }
 
